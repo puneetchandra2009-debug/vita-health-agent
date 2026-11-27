@@ -1,0 +1,8 @@
+streamlit
+requests
+python-dotenv
+plotly
+pandas
+numpy
+Pillow
+bleak

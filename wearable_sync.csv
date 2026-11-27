@@ -1,0 +1,6 @@
+packet_id,device,sleep_hours,resting_hr,hrv_drop,steps,stress,symptom_flag
+1. Meera (Low Sleep & Screen Headache),Apple Watch Series 9,4.8,88,22,3150,high,Headache & Eye Strain (Long Screen Time)
+2. Fire-Boltt Watch (Acidity After Heavy Lunch),Fire-Boltt Smartwatch (Health Connect),6.2,82,14,4120,moderate,Acidity & Stomach Bloating
+3. Garmin Watch (Mild Fever & Rest Needed),Garmin Forerunner,5.5,94,20,2100,high,Mild Fever & Body Ache
+4. Fitbit Watch (Well Rested & Feeling Good),Fitbit Charge 6,7.8,64,3,8200,low,None — Feeling Good
+5. Galaxy Watch (Urgent Heart Alert),Samsung Galaxy Watch,4.2,126,35,1200,high,RED FLAG: Chest Tightness & Dizziness

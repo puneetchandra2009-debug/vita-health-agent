@@ -1,0 +1,3 @@
+- Patient Vitals: Resting Heart Rate 88 Beats Per Minute (BPM), HRV down 22%, sleep 4.8 hrs.  
+- Main Concern: Headache, eye strain, high stress.  
+- Action Taken: Paused HIIT, advised gentle walk, hydration, and screen break.
